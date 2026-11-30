@@ -16,3 +16,6 @@ minimumReleaseAgeExclude:
   - '@marcalexiei/*'
 
 autoDedupe: true
+
+lockfile:
+  includeResolutionSettings: true
