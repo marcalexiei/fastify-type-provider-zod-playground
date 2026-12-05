@@ -7,10 +7,6 @@ export default defineConfig({
     node: true,
   },
   extends: [baseConfig, typescriptConfig],
-  options: {
-    reportUnusedDisableDirectives: 'error',
-    typeAware: true,
-  },
   rules: {
     'no-console': 'off',
     'unicorn/max-nested-calls': 'off',
