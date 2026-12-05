@@ -7,6 +7,9 @@ export default defineConfig({
     node: true,
   },
   extends: [baseConfig, typescriptConfig],
+  options: {
+    typeCheck: true,
+  },
   rules: {
     'no-console': 'off',
     'unicorn/max-nested-calls': 'off',
